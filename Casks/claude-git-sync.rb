@@ -1,6 +1,6 @@
 cask "claude-git-sync" do
-  version "0.1.1"
-  sha256 "e8e86ecd720c0ceeaad69daabac7b4ae0af1074a908fe61e449ffaaa7d81b3b9"
+  version "0.1.2"
+  sha256 "6982689e9692f04ba2b493949deacead2ffda999b80273053c4d84b6f250be83"
 
   url "https://github.com/sefagurel/claude-git-sync/releases/download/v#{version}/Claude-Git-Sync-#{version}.dmg"
   name "Claude Git Sync"
